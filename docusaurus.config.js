@@ -16,7 +16,7 @@ const config = {
 
   // Set the production url of your site here
   url: 'https://deselevators.ca', // Your GitHub Pages URL
-  baseUrl: '/docs/', // The repository name, preceded by a slash
+  baseUrl: '/doc/', // The repository name, preceded by a slash
   organizationName: 'Desben13', // Your GitHub username
   projectName: 'DES-Documentation', // Your repository name
   deploymentBranch: "gh-pages", // Deployment branch for GitHub Pages
@@ -103,7 +103,7 @@ const config = {
             items: [
               {
                 label: 'Documentation',
-                to: '/introduction',
+                to: 'docs/introduction',
               },
             ],
           },
