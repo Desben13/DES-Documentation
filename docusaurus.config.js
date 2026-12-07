@@ -15,8 +15,8 @@ const config = {
   favicon: 'newDESlogo.ico',
 
   // Set the production url of your site here
-  url: 'https://Desben13.github.io', // Your GitHub Pages URL
-  baseUrl: '/DES-Documentation/', // The repository name, preceded by a slash
+  url: 'https://deselevators.ca', // Your GitHub Pages URL
+  baseUrl: '/docs/', // The repository name, preceded by a slash
   organizationName: 'Desben13', // Your GitHub username
   projectName: 'DES-Documentation', // Your repository name
   deploymentBranch: "gh-pages", // Deployment branch for GitHub Pages
@@ -103,7 +103,7 @@ const config = {
             items: [
               {
                 label: 'Documentation',
-                to: '/docs/intro',
+                to: '/docs/introduction',
               },
             ],
           },
