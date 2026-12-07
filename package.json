@@ -1,6 +1,6 @@
 {
 
-  "packageManager": "yarn@4.18.1",
+  "packageManager": "yarn@1.22.22",
   
   "name": "des-documentation",
   "version": "0.0.0",
